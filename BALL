@@ -1,1 +1,16 @@
-if KEYDOWN[D] BALL x = -15
+if (keys["d"]) {
+    ball.x += 15;
+}
+
+if (keys["a"]) {
+    ball.x -= 15;
+}
+
+if (keys["w"]) {
+    ball.y -= 15;
+}
+
+if (keys["s"]) {
+    ball.x += 15;
+}
+
